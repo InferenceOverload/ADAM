@@ -1,0 +1,56 @@
+{
+  "mode": "development",
+  "gcp_project_id": "adam-hartford-dev",
+  "adam_version": "1.0.0",
+  
+  "hartford_integration": {
+    "rally_instance": "https://rally1.rallydev.com",
+    "rally_workspace": "hartford-development",
+    "github_org": "hartford-insurance",
+    "github_enterprise_url": "https://github.hartford.com",
+    "secret_manager_project": "adam-hartford-secrets",
+    "audit_log_project": "adam-hartford-audit",
+    "monitoring_project": "adam-hartford-monitoring"
+  },
+  
+  "workflow_settings": {
+    "max_concurrent_workflows": 5,
+    "default_timeout_minutes": 120,
+    "checkpoint_interval_minutes": 15,
+    "retry_attempts": 3,
+    "circuit_breaker_threshold": 5,
+    "circuit_breaker_timeout_seconds": 300,
+    "enable_rollback": true,
+    "enable_state_recovery": true,
+    "enable_sync_processing": false
+  },
+  
+  "security_settings": {
+    "default_security_level": "internal",
+    "encryption_key_project": "adam-hartford-keys",
+    "audit_retention_days": 2555,
+    "require_security_review": true,
+    "enable_data_classification": true,
+    "pci_compliance_required": true
+  },
+  
+  "logging_config": {
+    "level": "INFO",
+    "structured_logging": true,
+    "audit_logging": true,
+    "performance_logging": true,
+    "security_logging": true,
+    "gcp_logging_project": "adam-hartford-logging",
+    "log_retention_days": 365
+  },
+  
+  "capabilities": {
+    "rally_integration": true,
+    "github_analysis": true,
+    "code_generation": true,
+    "pr_creation": true,
+    "automated_testing": true,
+    "deployment_support": false,
+    "ai_code_review": true
+  }
+}
